@@ -142,7 +142,7 @@ Número de documento,Nombre,Estado,Estado Exacto,Orden. Especial?,Estado Orden. 
 45441,6622 SANLUFILM S.A. ✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27743,Enviado,F,CAS-PPAR1048M045,0,0,11/12/2026,EXPRESO LUJAN DEL CUYO SA,810737,48.8%,.00,T,9Ms2Pn8I,811316
 45434,6733 CARLOS ANIBAL SCIALPI ✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27738,Enviado,F,74662-00003-01,0,0,11/12/2026,CORREO ANDREANI SA,810170,49.0%,.00,T,0Qc5An1T,810712
 45322,9400774 CORREO OFICIAL DE LA REPUBLICA ARGENTINA SA ,Ejecución de la orden pendiente,Todo Aprobado,Orden de trabajo ,Liberada,F,CORASA/001,0,200,11/12/2026,EXPRESO CARGO SA,791034,34.0%,2138.00,,8Iv9Nk5M,
-45322,9400774 CORREO OFICIAL DE LA REPUBLICA ARGENTINA SA ,Ejecución de la orden pendiente,Todo Aprobado, ,,F,H11/AGUAA,1,9,11/12/2026,EXPRESO CARGO SA,791034,0.0%,.00,,8Iv9Nk5M,
+45322,9400774 CORREO OFICIAL DE LA REPUBLICA ARGENTINA SA ,Ejecución de la orden pendiente,Todo Aprobado, ,,F,H11/AGUAA,5,5,11/12/2026,EXPRESO CARGO SA,791034,0.0%,.00,,8Iv9Nk5M,
 45355,9403411 CAMPO AUSTRAL S.A. ,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27747,Enviado,F,CAS-PPAR1048T045,0,0,11/12/2026,CORREO ARGENTINO,795982,30.0%,.00,T,7Xm6Sv2Q,811815
 45407,12662 PRINTEMPS S.R.L. ✮✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27752,Enviado,F,04965-00176-00,0,0,14/12/2026,FLETE LOCAL,805997,56.2%,.00,T,2Sp0Fe1F,812977
 45417,12662 PRINTEMPS S.R.L. ✮✮✮,Ejecución de la orden pendiente,Todo Aprobado, ,,F,MTS518B,0,288,14/12/2026,FLETE LOCAL,807936,1.3%,227.52,,2Sp0Fe1F,
@@ -209,8 +209,8 @@ Número de documento,Nombre,Estado,Estado Exacto,Orden. Especial?,Estado Orden. 
 45470,2660 VICUNHA ARGENTINA SA (TINTORERIA ULLUM) ✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27788,Enviado,F,MTS536B,0,0,17/12/2026,EXPRESO CARGO SA,814927,30.0%,.00,T,5Dr6Pr8I,816937
 45405,5078 GRANJA SRL ✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27784,Enviado,F,CAS-PPAR10048T047,0,0,17/12/2026,FLETE LOCAL,805588,67.2%,.00,T,8Xs6Zk8N,816929
 45437,874 LILIANA SRL ,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27783,Enviado,F,CAS-PPAR1048T040,0,0,17/12/2026,FLETE LOCAL,810593,47.8%,.00,T,9Mb1Ks4W,816928
-45288,9400228 GRUPO EJE S.A. ✮✮,Parcialmente ejecutada,Todo Aprobado,Orden de trabajo,Abierta,F,CAS-PPA1048T040,0,3204,17/12/2026,EXPRESO CARGO SA,785260,47.7%,2082.60,,0Qk7Tz5E,817359
 45288,9400228 GRUPO EJE S.A. ✮✮,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27790,Enviado,F,CAS-PPA1048T040,0,3204,17/12/2026,EXPRESO CARGO SA,785260,47.7%,2082.60,T,0Qk7Tz5E,817358
+45288,9400228 GRUPO EJE S.A. ✮✮,Parcialmente ejecutada,Todo Aprobado,Orden de trabajo,Abierta,F,CAS-PPA1048T040,0,3204,17/12/2026,EXPRESO CARGO SA,785260,47.7%,2082.60,,0Qk7Tz5E,817359
 45469,9402290 BI MERCANTIL SAS ,Ejecución de la orden pendiente,Todo Aprobado,Orden de trabajo,,F,CAS-PPA1048T040,0,720,17/12/2026,TRANSPORTE MOSTTO,814707,46.9%,460.80,,6Cx3Az0M,
 45469,9402290 BI MERCANTIL SAS ,Ejecución de la orden pendiente,Todo Aprobado,Orden de trabajo ,Ensamblada,F,PPHR1216B,108,0,17/12/2026,TRANSPORTE MOSTTO,814707,50.9%,125.28,,6Cx3Az0M,
 45469,9402290 BI MERCANTIL SAS ,Ejecución de la orden pendiente,Todo Aprobado, ,,F,CAS-PPAR10048T047,6,0,17/12/2026,TRANSPORTE MOSTTO,814707,53.2%,59.64,,6Cx3Az0M,
@@ -356,7 +356,7 @@ Número de documento,Nombre,Estado,Estado Exacto,Orden. Especial?,Estado Orden. 
 45421,4089 SOBRERO Y CAGNOLO SA ✮✮,Ejecución de la orden pendiente,Todo Aprobado,Orden de trabajo,,F,CAS-PPA1048T045,0,864,04/01/2027,FLETE LOCAL,808677,30.3%,656.64,,9Or7Px4G,
 45494,558 LUIS & MIGUEL ZANNIELLO SACI ,Ejecución de la orden pendiente,Todo Aprobado,Orden de trabajo,,F,CAS-MTS548B,0,72,04/01/2027,EXPRESO CARGO SA,818446,53.9%,213.84,,2Rl2Nm1Q,
 45494,558 LUIS & MIGUEL ZANNIELLO SACI ,Ejecución de la orden pendiente,Todo Aprobado, ,,F,CAS-PPAR1048M045,72,0,04/01/2027,EXPRESO CARGO SA,818446,63.3%,86.40,,2Rl2Nm1Q,
-45494,558 LUIS & MIGUEL ZANNIELLO SACI ,Ejecución de la orden pendiente,Todo Aprobado,Orden de trabajo,,F,CAS-PPAR1048T043,0,72,04/01/2027,EXPRESO CARGO SA,818446,60.0%,82.80,,2Rl2Nm1Q,
+45494,558 LUIS & MIGUEL ZANNIELLO SACI ,Ejecución de la orden pendiente,Todo Aprobado, ,,F,CAS-PPAR1048T043,72,0,04/01/2027,EXPRESO CARGO SA,818446,60.0%,82.80,,2Rl2Nm1Q,
 45494,558 LUIS & MIGUEL ZANNIELLO SACI ,Ejecución de la orden pendiente,Todo Aprobado, ,,F,MTS524B,0,576,04/01/2027,EXPRESO CARGO SA,818446,60.1%,852.48,,2Rl2Nm1Q,
 45494,558 LUIS & MIGUEL ZANNIELLO SACI ,Ejecución de la orden pendiente,Todo Aprobado, ,,F,PPAR1024T,216,0,04/01/2027,EXPRESO CARGO SA,818446,20.0%,129.60,,2Rl2Nm1Q,
 45170,655 SWIFT SA ARGENTINA ,Ejecución de la orden pendiente,Todo Aprobado,Orden de trabajo,,F,CAS-PPAR1072T043,682,518,04/01/2027,EXPRESO LUJAN DEL CUYO SA,766908,46.9%,1644.00,,8Wb3Xi2L,
@@ -394,11 +394,11 @@ Número de documento,Nombre,Estado,Estado Exacto,Orden. Especial?,Estado Orden. 
 45459,86 EST GRAFICO IMPRESORES SA ✮✮,Ejecución de la orden pendiente,Todo Aprobado, ,,F,PPAR1024T,216,0,05/02/2027,EXPRESO CARGO SA,813295,7.7%,112.32,,9Xw3Zi2V,
 45372,9402388 PASQUALE S.R.L. ,Ejecución de la orden pendiente,Todo Aprobado,Orden de trabajo,,F,CAS-PPAR1048T045,0,540,05/02/2027,EXPRESO CARGO SA,799649,30.5%,442.80,,,
 45372,9402388 PASQUALE S.R.L. ,Ejecución de la orden pendiente,Todo Aprobado, ,,F,PPHR15048XT,24,0,05/02/2027,EXPRESO CARGO SA,799649,53.4%,624.00,,,
-45454,1386 FRIGORIFICO PALADINI SA ✮✮,Ejecución de la orden pendiente,Todo Aprobado,Orden de trabajo,,F,CAS-PPAR1048T043,0,684,16/02/2027,FLETE LOCAL,812778,42.9%,526.68,,0Ut2Zv0U,
+45454,1386 FRIGORIFICO PALADINI SA ✮✮,Ejecución de la orden pendiente,Todo Aprobado, ,,F,CAS-PPAR1048T043,684,0,16/02/2027,FLETE LOCAL,812778,42.9%,526.68,,0Ut2Zv0U,
 45461,86 EST GRAFICO IMPRESORES SA ✮✮,Ejecución de la orden pendiente,Todo Aprobado,Orden de trabajo,,F,CAS-PPAR1048T045,0,1404,08/03/2027,EXPRESO CARGO SA,813297,34.1%,1193.40,,9Xw3Zi2V,
 45461,86 EST GRAFICO IMPRESORES SA ✮✮,Ejecución de la orden pendiente,Todo Aprobado, ,,F,H11/CPE,4,0,08/03/2027,EXPRESO CARGO SA,813297,57.4%,100.00,,9Xw3Zi2V,
 45461,86 EST GRAFICO IMPRESORES SA ✮✮,Ejecución de la orden pendiente,Todo Aprobado, ,,F,PPAR1024T,216,0,08/03/2027,EXPRESO CARGO SA,813297,7.7%,112.32,,9Xw3Zi2V,
-45452,1386 FRIGORIFICO PALADINI SA ✮✮,Ejecución de la orden pendiente,Todo Aprobado,Orden de trabajo,,F,CAS-PPAR1048T043,108,108,17/03/2027,FLETE LOCAL,812676,42.9%,166.32,,0Ut2Zv0U,
+45452,1386 FRIGORIFICO PALADINI SA ✮✮,Ejecución de la orden pendiente,Todo Aprobado, ,,F,CAS-PPAR1048T043,216,0,17/03/2027,FLETE LOCAL,812676,42.9%,166.32,,0Ut2Zv0U,
 45486,655 SWIFT SA ARGENTINA ,Ejecución de la orden pendiente,Todo Aprobado,Orden de trabajo,,F,CAS-PPAR1072T043,0,1104,22/03/2027,EXPRESO LUJAN DEL CUYO SA,816945,49.6%,1512.48,,8Wb3Xi2L,
 45086,1029 DREAN SA ,Ejecución de la orden pendiente,Todo Aprobado, ,,F,MTS548B,1008,0,,EXPRESO CARGO SA,754101,18.1%,1784.16,,6Ng7Hp1X,
 45085,1029 DREAN SA ,Ejecución de la orden pendiente,Todo Aprobado, ,,F,MTS548B,1008,0,,EXPRESO CARGO SA,754102,18.1%,1784.16,,6Ng7Hp1X,
