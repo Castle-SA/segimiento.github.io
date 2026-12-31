@@ -4,8 +4,8 @@ Número de documento,Nombre,Estado,Estado Exacto,Orden. Especial?,Estado Orden. 
 45201,9403280 ENRIQUES MARCELA ALEJANDRA ✮✮✮✮,Parcialmente ejecutada,Todo Aprobado,Factura de venta 41790,Pagado por completo,F,MTS518B,0,96,17/11/2026,EXPRESO LUJAN DEL CUYO SA,772602,8.2%,81.60,,,783368
 45247,12787 FLEXCOLOR SRL ✮✮,Parcialmente ejecutada,Todo Aprobado,Factura de venta 41839,Pagado por completo,F,MTS518B,0,144,24/11/2026,EXPRESO LUJAN DEL CUYO SA,779671,1.3%,113.76,,3Jc0Cw5E,790333
 45237,86 EST GRAFICO IMPRESORES SA ✮✮,Parcialmente ejecutada,Todo Aprobado,Factura de venta 41876,Pagado por completo,F,H11/48,0,3,25/11/2026,EXPRESO CARGO SA,777956,74.7%,45.00,,9Xw3Zi2V,792543
-45309,3769 GAROFOLI CONSTRUCCIONES SRL ✮✮,Parcialmente ejecutada,Todo Aprobado,Factura de venta 41909,Abierta,F,MTS518B,0,960,27/11/2026,RODRIGUEZ HNOS. TRANSP. SA,788576,-1.3%,739.20,,7Qv9Mi1Z,795969
 45309,3769 GAROFOLI CONSTRUCCIONES SRL ✮✮,Parcialmente ejecutada,Todo Aprobado,Factura de venta 41899,Abierta,F,MTS518B,0,960,27/11/2026,RODRIGUEZ HNOS. TRANSP. SA,788576,-1.3%,739.20,,7Qv9Mi1Z,795240
+45309,3769 GAROFOLI CONSTRUCCIONES SRL ✮✮,Parcialmente ejecutada,Todo Aprobado,Factura de venta 41909,Abierta,F,MTS518B,0,960,27/11/2026,RODRIGUEZ HNOS. TRANSP. SA,788576,-1.3%,739.20,,7Qv9Mi1Z,795969
 45306,2915 COMPANIA LA PILARICA SA ✮✮,Parcialmente ejecutada,Todo Aprobado,Orden de trabajo,Abierta,F,CAS-PPAR548T045,0,216,30/11/2026,EXPRESO CARGO SA,787608,9.5%,90.72,,8Ds2Kv5E,797813
 45309,3769 GAROFOLI CONSTRUCCIONES SRL ✮✮,Parcialmente ejecutada,Todo Aprobado,Factura de venta 41926,Abierta,F,MTS518B,0,960,30/11/2026,RODRIGUEZ HNOS. TRANSP. SA,788576,-1.3%,739.20,,7Qv9Mi1Z,797692
 45057,178 DROGUERIA DEL SUD S.A. ,Ejecución de la orden pendiente,Todo Aprobado,Orden de trabajo,,F,CAS-PPAR1048T040,0,1872,01/12/2026,EXPRESO CARGO SA,750507,38.3%,1123.20,,5Mx5Rs0E,
@@ -33,8 +33,8 @@ Número de documento,Nombre,Estado,Estado Exacto,Orden. Especial?,Estado Orden. 
 45335,12662 PRINTEMPS S.R.L. ✮✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27704,Enviado,F,04965-00014-00,0,0,03/12/2026,BARRY LATIMER,792782,0.0%,.00,T,2Sp0Fe1F,804381
 45335,12662 PRINTEMPS S.R.L. ✮✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27704,Enviado,F,04970-00154-00,0,0,03/12/2026,BARRY LATIMER,792782,0.0%,.00,T,2Sp0Fe1F,804381
 45399,2097 EL CASERITO S.A. ,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27709,Enviado,F,CAS-PPAR1048M045,0,0,03/12/2026,EXPRESO LANCIONI,804386,54.2%,.00,T,5Dx1Ud1N,804753
-45306,2915 COMPANIA LA PILARICA SA ✮✮,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27716,Enviado,F,CAS-PPAR548T045,0,216,03/12/2026,EXPRESO CARGO SA,787608,9.5%,90.72,T,8Ds2Kv5E,805794
 45306,2915 COMPANIA LA PILARICA SA ✮✮,Parcialmente ejecutada,Todo Aprobado,Orden de trabajo,Abierta,F,CAS-PPAR548T045,0,216,03/12/2026,EXPRESO CARGO SA,787608,9.5%,90.72,,8Ds2Kv5E,806101
+45306,2915 COMPANIA LA PILARICA SA ✮✮,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27716,Enviado,F,CAS-PPAR548T045,0,216,03/12/2026,EXPRESO CARGO SA,787608,9.5%,90.72,T,8Ds2Kv5E,805794
 45337,3089 ARNEG ARGENTINA S.A. ✮✮,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27706,Enviado,F,3089/029,0,0,03/12/2026,FLETE LOCAL,792784,100.0%,.00,T,7Rx7Ub2H,804383
 45392,4381 IBERCONSA DE ARGENTINA SA ,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27713,Enviado,F,CAS-PPAR1072T045,0,0,03/12/2026,TRANSPORTE TOMASSINI,803025,20.2%,.00,T,9Lx6Mu2V,805249
 45373,4733 TECNOSISTEM SRL ✮✮,Ejecución de la orden pendiente,Todo Aprobado, ,,F,MTS548B,288,252,03/12/2026,EXPRESO CARGO SA,800054,40.8%,1323.00,,4Mf4Bj0L,
@@ -69,8 +69,8 @@ Número de documento,Nombre,Estado,Estado Exacto,Orden. Especial?,Estado Orden. 
 45304,2645 KOWZEF SA ,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27727,Enviado,F,2645/001,0,0,09/12/2026,EXPRESO CARGO SA,787495,47.9%,.00,T,4Jv3Vh9Z,808141
 45412,279 HONDA MOTOR DE ARGENTINA S.A. ,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27726,Enviado,F,04169-00058-93,0,0,09/12/2026,EXPRESO CARGO SA,807063,56.2%,.00,T,1Rf6Ez5C,807935
 45412,279 HONDA MOTOR DE ARGENTINA S.A. ,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27726,Enviado,F,04169-00063-93,0,0,09/12/2026,EXPRESO CARGO SA,807063,47.2%,.00,T,1Rf6Ez5C,807935
-45412,279 HONDA MOTOR DE ARGENTINA S.A. ,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27726,Enviado,F,60951-00000-00,0,10,09/12/2026,EXPRESO CARGO SA,807063,100.0%,265.00,T,1Rf6Ez5C,807935
 45412,279 HONDA MOTOR DE ARGENTINA S.A. ,Parcialmente ejecutada,Todo Aprobado,Factura de venta 41986,Abierta,F,60951-00000-00,0,10,09/12/2026,EXPRESO CARGO SA,807063,100.0%,265.00,,1Rf6Ez5C,809192
+45412,279 HONDA MOTOR DE ARGENTINA S.A. ,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27726,Enviado,F,60951-00000-00,0,10,09/12/2026,EXPRESO CARGO SA,807063,100.0%,265.00,T,1Rf6Ez5C,807935
 45419,474 ARRE BEEF S.A. ✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27730,Enviado,F,CZ-US-2T,0,0,09/12/2026,RETIRAN,808250,0.0%,.00,T,2Rb8Qp5B,808572
 45419,474 ARRE BEEF S.A. ✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27730,Enviado,F,PPAR15048T,0,0,09/12/2026,RETIRAN,808250,0.0%,.00,T,2Rb8Qp5B,808572
 45346,9403266 KADAE S A ✮✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27722,Enviado,F,MVAQUA180,0,0,09/12/2026,FLETE LOCAL,794425,47.9%,.00,T,,807811
@@ -105,8 +105,8 @@ Número de documento,Nombre,Estado,Estado Exacto,Orden. Especial?,Estado Orden. 
 45431,4381 IBERCONSA DE ARGENTINA SA ,Ejecución de la orden pendiente,Todo Aprobado,Orden de trabajo,,F,CAS-PPAR1048T045,0,2016,14/12/2026,TRANSPORTE TOMASSINI,809531,21.9%,1471.68,,9Lx6Mu2V,
 45418,814 OBLAK HNOS SACIFI ,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27751,Enviado,F,07063-00001-24,0,0,14/12/2026,EXPRESO CARGO SA,808144,33.0%,.00,T,1Hy0Vd3I,812776
 45448,9400959 PANIFICADORA ESTADIO SA ✮✮,Ejecución de la orden pendiente,Todo Aprobado,Orden de trabajo,,F,CAS-PPAR1048T040,0,540,14/12/2026,FLETE LOCAL,811715,59.6%,480.60,,,
-45415,9401225 WANCHESE ARGENTINA SRL ✮✮✮,Parcialmente ejecutada,Todo Aprobado,Factura de venta 42014,Pagado por completo,F,CAS-PPAR1048A045,0,180,14/12/2026,TRANSPORTE TOMASSINI,807711,34.5%,156.60,,4Rc2Gv8A,814252
 45415,9401225 WANCHESE ARGENTINA SRL ✮✮✮,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27755,Enviado,F,CAS-PPAR1048A045,0,180,14/12/2026,TRANSPORTE TOMASSINI,807711,34.5%,156.60,T,4Rc2Gv8A,813612
+45415,9401225 WANCHESE ARGENTINA SRL ✮✮✮,Parcialmente ejecutada,Todo Aprobado,Factura de venta 42014,Pagado por completo,F,CAS-PPAR1048A045,0,180,14/12/2026,TRANSPORTE TOMASSINI,807711,34.5%,156.60,,4Rc2Gv8A,814252
 45446,9403252 EDUARDO GHERBEZZA S. A. S. ✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27753,Enviado,F,MVADDCE180,0,0,14/12/2026,RETIRAN,811182,79.1%,.00,T,,813286
 45453,9403252 EDUARDO GHERBEZZA S. A. S. ✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27757,Enviado,F,MVAQUA180,0,0,14/12/2026,RETIRAN,812777,42.2%,.00,T,,814136
 45439,9403384 BAIRESDOM SERVICIOS INDUSTRIALES S.R.L ✮✮✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27754,Enviado,F,2025/003,0,0,14/12/2026,EXPRESO CARGO SA,810830,65.1%,.00,T,,813287
@@ -148,22 +148,22 @@ Número de documento,Nombre,Estado,Estado Exacto,Orden. Especial?,Estado Orden. 
 44602,533 METALBO SRL ✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27782,Enviado,T,EAX2512T,0,0,16/12/2026,FELICI JORGE ARIEL,683483,72.0%,.00,T,7Wa0Pl2P,816266
 45139,9400962 CRYSTAL-ICE S.R.L. ✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27780,Enviado,F,PPAR512T,0,0,16/12/2026,FLETE LOCAL,760666,-18.8%,.00,T,4Is2Rn8E,816151
 45464,9403411 CAMPO AUSTRAL S.A. ,Parcialmente ejecutada,Todo Aprobado,Orden de trabajo,,F,CAS-PPAR1048T043,0,504,16/12/2026,CORREO ANDREANI SA,813931,42.5%,403.20,,7Xm6Sv2Q,
-45315,969 COTO CENTRO INTEGRAL DE COMERCIALIZACION SA ✮✮,Parcialmente ejecutada,Todo Aprobado,Orden de trabajo,Abierta,F,CAS-PPAR1048T040,0,7452,16/12/2026,EXPRESO CARGO SA,789613,43.1%,4843.80,,8Os9Yf5O,816267
 45315,969 COTO CENTRO INTEGRAL DE COMERCIALIZACION SA ✮✮,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27781,Enviado,F,CAS-PPAR1048T040,0,7452,16/12/2026,EXPRESO CARGO SA,789613,43.1%,4843.80,T,8Os9Yf5O,816264
+45315,969 COTO CENTRO INTEGRAL DE COMERCIALIZACION SA ✮✮,Parcialmente ejecutada,Todo Aprobado,Orden de trabajo,Abierta,F,CAS-PPAR1048T040,0,7452,16/12/2026,EXPRESO CARGO SA,789613,43.1%,4843.80,,8Os9Yf5O,816267
 45360,12706 LA GAUCHITA SACI ✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27786,Enviado,F,CAS-PPA1048T040,0,0,17/12/2026,CORREO ANDREANI SA,796952,48.6%,.00,T,0Pq7Yr6O,816935
 45397,2475 GAMISOL Y CIA SA ,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27787,Enviado,F,CAS-PPA1048T040,0,0,17/12/2026,EXPRESO CARGO SA,804070,54.7%,.00,T,8Ax3Mu7O,816936
 45470,2660 VICUNHA ARGENTINA SA (TINTORERIA ULLUM) ✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27788,Enviado,F,MTS536B,0,0,17/12/2026,EXPRESO CARGO SA,814927,30.0%,.00,T,5Dr6Pr8I,816937
 45405,5078 GRANJA SRL ✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27784,Enviado,F,CAS-PPAR10048T047,0,0,17/12/2026,FLETE LOCAL,805588,67.2%,.00,T,8Xs6Zk8N,816929
 45437,874 LILIANA SRL ,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27783,Enviado,F,CAS-PPAR1048T040,0,0,17/12/2026,FLETE LOCAL,810593,47.8%,.00,T,9Mb1Ks4W,816928
-45288,9400228 GRUPO EJE S.A. ✮✮,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27790,Enviado,F,CAS-PPA1048T040,0,3204,17/12/2026,EXPRESO CARGO SA,785260,47.7%,2082.60,T,0Qk7Tz5E,817358
 45288,9400228 GRUPO EJE S.A. ✮✮,Parcialmente ejecutada,Todo Aprobado,Orden de trabajo,Abierta,F,CAS-PPA1048T040,0,3204,17/12/2026,EXPRESO CARGO SA,785260,47.7%,2082.60,,0Qk7Tz5E,817359
+45288,9400228 GRUPO EJE S.A. ✮✮,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27790,Enviado,F,CAS-PPA1048T040,0,3204,17/12/2026,EXPRESO CARGO SA,785260,47.7%,2082.60,T,0Qk7Tz5E,817358
 45469,9402290 BI MERCANTIL SAS ,Ejecución de la orden pendiente,Todo Aprobado,Orden de trabajo,,F,CAS-PPA1048T040,0,720,17/12/2026,TRANSPORTE MOSTTO,814707,46.9%,460.80,,6Cx3Az0M,
 45469,9402290 BI MERCANTIL SAS ,Ejecución de la orden pendiente,Todo Aprobado,Orden de trabajo ,Ensamblada,F,PPHR1216B,108,0,17/12/2026,TRANSPORTE MOSTTO,814707,50.9%,125.28,,6Cx3Az0M,
 45469,9402290 BI MERCANTIL SAS ,Ejecución de la orden pendiente,Todo Aprobado, ,,F,CAS-PPAR10048T047,6,0,17/12/2026,TRANSPORTE MOSTTO,814707,53.2%,59.64,,6Cx3Az0M,
 45464,9403411 CAMPO AUSTRAL S.A. ,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27785,Enviado,F,CAS-PPAR10048T047,0,0,17/12/2026,CORREO ANDREANI SA,813931,52.0%,.00,T,7Xm6Sv2Q,816930
 45327,9403478 DOÑA CAROLINA S.A.S. ,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27789,Enviado,F,CAS-PPAR10048T047,0,0,17/12/2026,CORREO ANDREANI SA,791671,40.4%,.00,T,,817145
-45241,1029 DREAN SA ,Parcialmente ejecutada,Todo Aprobado,Orden de trabajo,Abierta,F,CAS-MTS548B,324,792,18/12/2026,EXPRESO CARGO SA,778357,22.6%,1975.32,,6Ng7Hp1X,818003
 45241,1029 DREAN SA ,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27799,Enviado,F,CAS-MTS548B,324,792,18/12/2026,EXPRESO CARGO SA,778357,22.6%,1975.32,T,6Ng7Hp1X,817970
+45241,1029 DREAN SA ,Parcialmente ejecutada,Todo Aprobado,Orden de trabajo,Abierta,F,CAS-MTS548B,324,792,18/12/2026,EXPRESO CARGO SA,778357,22.6%,1975.32,,6Ng7Hp1X,818003
 45423,12815 INDUSTRIAS AVICOLAS SA ✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27794,Enviado,F,PPHR1216B,0,0,18/12/2026,TRANSPORTE MOSTTO,808885,48.5%,-57.72,T,4Jk9Hq6A,817756
 45137,2109 HELACOR SA ✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27791,Enviado,F,CAS-PPAR10048T047,0,0,18/12/2026,EXPRESO CARGO SA,760462,39.4%,.00,T,4Yh6Fm9H,817591
 44863,3089 ARNEG ARGENTINA S.A. ✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27795,Enviado,F,3089/016,0,0,18/12/2026,FLETE LOCAL,721285,2.4%,.00,T,7Rx7Ub2H,817895
@@ -195,8 +195,8 @@ Número de documento,Nombre,Estado,Estado Exacto,Orden. Especial?,Estado Orden. 
 45490,9400962 CRYSTAL-ICE S.R.L. ✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27802,Enviado,F,PPA1548TE,0,0,21/12/2026,FLETE LOCAL,817637,44.6%,.00,T,4Is2Rn8E,818231
 45408,9401970 FIDEOS RIVOLI S.A. ,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27809,Enviado,F,CAS-PPAR1048T045,0,0,21/12/2026,LA SEVILLANITA SRL,806202,0.0%,.00,T,6Ln5Kd4D,819589
 45475,9402328 ARGENPACK CORRUGADOS SA ✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27805,Enviado,F,BV001,0,0,21/12/2026,EXPRESO CARGO SA,815745,50.1%,.00,T,ulwBCyTv,818550
-45483,1653 GEMINELLI SA ✮✮,Parcialmente ejecutada,Todo Aprobado,Orden de trabajo,Abierta,F,CAS-PPA1048T045,0,612,22/12/2026,FLETE LOCAL,816375,20.7%,410.04,,1Vq2Ys5Z,821337
 45483,1653 GEMINELLI SA ✮✮,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27824,Enviado,F,CAS-PPA1048T045,0,612,22/12/2026,FLETE LOCAL,816375,20.7%,410.04,T,1Vq2Ys5Z,821335
+45483,1653 GEMINELLI SA ✮✮,Parcialmente ejecutada,Todo Aprobado,Orden de trabajo,Abierta,F,CAS-PPA1048T045,0,612,22/12/2026,FLETE LOCAL,816375,20.7%,410.04,,1Vq2Ys5Z,821337
 45112,202 FRIGORIFICO DE AVES SOYCHU SA ✮✮,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27822,Enviado,F,PPHR1216A,0,0,22/12/2026,EXPRESO CARGO SA,757787,41.1%,.00,T,5Ow8Cg8A,821326
 45119,3089 ARNEG ARGENTINA S.A. ✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27820,Enviado,F,3089/027,0,0,22/12/2026,FLETE LOCAL,757789,25.0%,.00,T,7Rx7Ub2H,820690
 45303,3089 ARNEG ARGENTINA S.A. ✮✮,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27819,Enviado,F,3089/078,0,0,22/12/2026,FLETE LOCAL,787715,31.7%,-14.50,T,7Rx7Ub2H,820688
@@ -275,8 +275,8 @@ Número de documento,Nombre,Estado,Estado Exacto,Orden. Especial?,Estado Orden. 
 45522,12849 FERRERO ARGENTINA SA ✮✮,Ejecución de la orden pendiente,Todo Aprobado,Orden de trabajo,,F,CAS-PPAR1072T045,0,240,30/12/2026,EXPRESO CARGO SA,823326,38.1%,333.60,,5Oy9Im9F,
 45515,1343 NEWSAN SA ✮✮,Ejecución de la orden pendiente,Todo Aprobado,Orden de trabajo,,F,CAS-PPAR1072T045,118,170,30/12/2026,EXPRESO CARGO SA,822149,27.1%,339.84,,1Xr6So1J,
 45499,15294 PROMAPLA SRL ,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27868,Enviado,F,CAS-PPA1072T040,72,0,30/12/2026,FLETE LOCAL,818762,55.9%,83.52,T,6Hd9Bz5N,826508
-45112,202 FRIGORIFICO DE AVES SOYCHU SA ✮✮,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27892,Enviado,F,CAS-PPA1048T040,0,1944,30/12/2026,EXPRESO CARGO SA,757787,100.0%,1399.68,T,5Ow8Cg8A,827811
 45112,202 FRIGORIFICO DE AVES SOYCHU SA ✮✮,Parcialmente ejecutada,Todo Aprobado,Orden de trabajo,Abierta,F,CAS-PPA1048T040,0,1944,30/12/2026,EXPRESO CARGO SA,757787,100.0%,1399.68,,5Ow8Cg8A,827822
+45112,202 FRIGORIFICO DE AVES SOYCHU SA ✮✮,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27892,Enviado,F,CAS-PPA1048T040,0,1944,30/12/2026,EXPRESO CARGO SA,757787,100.0%,1399.68,T,5Ow8Cg8A,827811
 45117,202 FRIGORIFICO DE AVES SOYCHU SA ✮✮,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27891,Enviado,F,CAS-PPA1048T040,0,0,30/12/2026,EXPRESO CARGO SA,757788,52.3%,.00,T,5Ow8Cg8A,827810
 45117,202 FRIGORIFICO DE AVES SOYCHU SA ✮✮,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27890,Enviado,F,PPHR1216A,0,0,30/12/2026,EXPRESO CARGO SA,757788,41.1%,.00,T,5Ow8Cg8A,827800
 45117,202 FRIGORIFICO DE AVES SOYCHU SA ✮✮,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27890,Enviado,F,PPHR1216B,0,0,30/12/2026,EXPRESO CARGO SA,757788,43.0%,.00,T,5Ow8Cg8A,827800
@@ -298,8 +298,8 @@ Número de documento,Nombre,Estado,Estado Exacto,Orden. Especial?,Estado Orden. 
 45339,3089 ARNEG ARGENTINA S.A. ✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27880,Enviado,F,3089/051,0,0,30/12/2026,FLETE LOCAL,793190,85.3%,.00,T,7Rx7Ub2H,827279
 45477,3089 ARNEG ARGENTINA S.A. ✮✮,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27878,Enviado,F,3089/039,6000,0,30/12/2026,FLETE LOCAL,815950,84.8%,1179.60,T,7Rx7Ub2H,827277
 45477,3089 ARNEG ARGENTINA S.A. ✮✮,Parcialmente ejecutada,Todo Aprobado,Orden de trabajo ,Ensamblada,F,3089/039,6000,0,30/12/2026,FLETE LOCAL,815950,84.8%,1179.60,,7Rx7Ub2H,
-45477,3089 ARNEG ARGENTINA S.A. ✮✮,Parcialmente ejecutada,Todo Aprobado,Orden de trabajo ,Ensamblada,F,3089/040,2000,0,30/12/2026,FLETE LOCAL,815950,87.4%,632.00,,7Rx7Ub2H,
 45477,3089 ARNEG ARGENTINA S.A. ✮✮,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27878,Enviado,F,3089/040,2000,0,30/12/2026,FLETE LOCAL,815950,87.4%,632.00,T,7Rx7Ub2H,827277
+45477,3089 ARNEG ARGENTINA S.A. ✮✮,Parcialmente ejecutada,Todo Aprobado,Orden de trabajo ,Ensamblada,F,3089/040,2000,0,30/12/2026,FLETE LOCAL,815950,87.4%,632.00,,7Rx7Ub2H,
 45477,3089 ARNEG ARGENTINA S.A. ✮✮,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27869,Enviado,F,3089/052,0,0,30/12/2026,FLETE LOCAL,815950,7.6%,.00,T,7Rx7Ub2H,826509
 45518,3958 CN SERVICIOS SRL ✮✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27872,Enviado,F,PPAR1024T,0,0,30/12/2026,FLETE LOCAL,822594,11.1%,.00,T,1Mr2Cv3E,826519
 45511,433 MOLLON SA ✮✮,Aprobación pendiente,Todo Aprobado, ,,F,EAX2512T,0,2,30/12/2026,EXPRESO CARGO SA,821740,0.0%,.00,,3Gj7Vu0K,
@@ -313,8 +313,8 @@ Número de documento,Nombre,Estado,Estado Exacto,Orden. Especial?,Estado Orden. 
 45442,682 MAYO TRANSFORMADORES S.R.L. ✮✮,Parcialmente ejecutada,Todo Aprobado,Factura de venta 42130,Abierta,F,MTS512B,0,720,30/12/2026,FLETE LOCAL,810738,41.8%,360.00,,0We8Yn4Q,827044
 45442,682 MAYO TRANSFORMADORES S.R.L. ✮✮,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27875,Enviado,F,MF512T,0,0,30/12/2026,FLETE LOCAL,810738,47.3%,.00,T,0We8Yn4Q,826939
 45521,682 MAYO TRANSFORMADORES S.R.L. ✮✮,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27884,Enviado,F,MF512T,0,412,30/12/2026,FLETE LOCAL,823103,47.3%,618.00,T,0We8Yn4Q,827670
-45521,682 MAYO TRANSFORMADORES S.R.L. ✮✮,Parcialmente ejecutada,Todo Aprobado,Factura de venta 42138,Abierta,F,MTS512B,0,720,30/12/2026,FLETE LOCAL,823103,42.3%,360.00,,0We8Yn4Q,827775
 45521,682 MAYO TRANSFORMADORES S.R.L. ✮✮,Parcialmente ejecutada,Todo Aprobado,Factura de venta 42124,Abierta,F,MTS512B,0,720,30/12/2026,FLETE LOCAL,823103,42.3%,360.00,,0We8Yn4Q,826516
+45521,682 MAYO TRANSFORMADORES S.R.L. ✮✮,Parcialmente ejecutada,Todo Aprobado,Factura de venta 42138,Abierta,F,MTS512B,0,720,30/12/2026,FLETE LOCAL,823103,42.3%,360.00,,0We8Yn4Q,827775
 45521,682 MAYO TRANSFORMADORES S.R.L. ✮✮,Parcialmente ejecutada,Todo Aprobado,Ejecución de pedido de artículo 27866,Enviado,F,CAS-PPAR1048T043,0,0,30/12/2026,FLETE LOCAL,823103,45.2%,.00,T,0We8Yn4Q,826506
 45369,86 EST GRAFICO IMPRESORES SA ✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27874,Enviado,F,H11/48,0,0,30/12/2026,EXPRESO CARGO SA,797827,83.1%,.00,T,9Xw3Zi2V,826835
 45369,86 EST GRAFICO IMPRESORES SA ✮✮,Facturada,Todo Aprobado,Ejecución de pedido de artículo 27874,Enviado,F,CAS-PPAR1048T043,0,0,30/12/2026,EXPRESO CARGO SA,797827,45.5%,.00,T,9Xw3Zi2V,826835
